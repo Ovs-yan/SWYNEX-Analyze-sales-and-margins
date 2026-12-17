@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"2026-01 Accessories net_sales = 22390 (20 records)","Filtered data sum = 22390, 20 records",Pass,T01.png
+T02,Missing or empty input,"2026-02 Office has 0 returns, return_rate = 0% without error","Template shows 0.00%, no error",Pass,T02.png
+T03,Constraint violation,"Returned order ORD-0073 contributes 0 to net_sales and cost","net_sales = 0, cost = 0, gross_profit = 0",Pass,T03.png
